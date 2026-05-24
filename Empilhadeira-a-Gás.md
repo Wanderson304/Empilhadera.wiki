@@ -8,6 +8,7 @@
 [Alavancas da empilhadeira Yale](https://www.youtube.com/watch?v=3X3EBaoUFzw) <br>
 [Como Operar Empilhadeira - Alavancas](https://www.youtube.com/watch?v=Jdj_-EUE-RQ) - [[BASE]] <br>
 [como operar uma empilhadeira hyster tutorial](https://www.youtube.com/watch?v=ZrDghHpsWfI) <br>
+[Como Operar Empilhadeira Hyster Monotrol , Controles , Funções e Partida](https://www.youtube.com/watch?v=VE-XuN51W2Y) - [[BASE]] <br>
 
 [Como operar Empilhadeira](https://www.youtube.com/watch?v=Y0XrLHJbCjs) <br>
 [Aprenda Técnicas Para Fazer um Bom Teste - Brasil](https://www.youtube.com/watch?v=-rIG_VwLXC0) <br>
