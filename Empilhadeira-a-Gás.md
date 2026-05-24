@@ -17,3 +17,4 @@
 [Exercícios Curso Operador de Empilhadeira/Parte 2 + Troca do Gás](https://www.youtube.com/watch?v=w5GowRlSf3c) <br>
 [Organizando Paletes de Coca-Cola com Empilhadeira | Rotina Real de Operador](https://www.youtube.com/watch?v=29_sYCCHvgY) <br>
 [Como fazer baliza com empilhadeira](https://www.youtube.com/watch?v=y-7hds9vu1o) - [[BASE]] <br>
+[Como Subir e Descer Rampas com Empilhadeira | Dica de Operador](https://www.youtube.com/watch?v=dDuftnqS8yM) <br>
