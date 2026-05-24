@@ -13,4 +13,4 @@
 [Primeiros exercícios - Curso Operador de Empilhadeira I Parte 01](https://www.youtube.com/watch?v=TPlZnR4zMzM) <br>
 [Exercícios Curso Operador de Empilhadeira/Parte 2 + Troca do Gás](https://www.youtube.com/watch?v=w5GowRlSf3c) <br>
 [Organizando Paletes de Coca-Cola com Empilhadeira | Rotina Real de Operador](https://www.youtube.com/watch?v=29_sYCCHvgY) <br>
-[Como fazer baliza com empilhadeira](https://www.youtube.com/watch?v=y-7hds9vu1o) <br>
+[Como fazer baliza com empilhadeira](https://www.youtube.com/watch?v=y-7hds9vu1o) - [[BASE]] <br>
