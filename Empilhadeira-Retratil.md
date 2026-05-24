@@ -16,4 +16,5 @@
 [Dica para operador de empilhadeira retratril em barracão grande | Homem Máquina](https://www.youtube.com/watch?v=lEPlhWSnpUI) <br>
 [Como BAIXAR PALETE do Aéreo Empilhadeira Still](https://www.youtube.com/watch?v=y2Z6aNT20Ek) - [[BASE]] <br>
 [Como BAIXAR um PALETE com EMPILHADEIRA Elétrica?](https://www.youtube.com/watch?v=M08ZzAFKkfI) - [[BASE]] <br>
+[Empilhadeira retrátil empilhando pallet em lugar apertado](https://www.youtube.com/watch?v=a2rIyHDH6NY) <br>
 
