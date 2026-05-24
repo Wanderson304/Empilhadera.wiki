@@ -9,6 +9,7 @@
 [Como Operar Empilhadeira - Alavancas](https://www.youtube.com/watch?v=Jdj_-EUE-RQ) - [[BASE]] <br>
 [como operar uma empilhadeira hyster tutorial](https://www.youtube.com/watch?v=ZrDghHpsWfI) <br>
 [Como Operar Empilhadeira Hyster Monotrol , Controles , Funções e Partida](https://www.youtube.com/watch?v=VE-XuN51W2Y) - [[BASE]] <br>
+[Comandos da Empilhadeira](https://www.youtube.com/watch?v=V4HEXn9PrU4) <br>
 
 [Como operar Empilhadeira](https://www.youtube.com/watch?v=Y0XrLHJbCjs) <br>
 [Primeiros exercícios - Curso Operador de Empilhadeira I Parte 01](https://www.youtube.com/watch?v=TPlZnR4zMzM) <br>
