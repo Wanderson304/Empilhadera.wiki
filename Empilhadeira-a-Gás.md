@@ -1,6 +1,8 @@
 **Empilhadeira a Gás**
 
 [APRENDA de UMA VEZ POR TODAS a operar uma EMPILHADEIRA](https://www.youtube.com/watch?v=FYrfs8OyecY) - [[BASE]] <br>
+[Como Operar Empilhadeira - Alavancas](https://www.youtube.com/watch?v=Jdj_-EUE-RQ) - [[BASE]] <br>
+
 [Como operar Empilhadeira](https://www.youtube.com/watch?v=Y0XrLHJbCjs) <br>
 [Aprenda Técnicas Para Fazer um Bom Teste - Brasil](https://www.youtube.com/watch?v=-rIG_VwLXC0) <br>
 
