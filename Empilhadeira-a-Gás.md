@@ -5,6 +5,7 @@
 [Check List de empilhadeira | RDL CURSOS E TREINAMENTOS](https://www.youtube.com/watch?v=U_a6qRmt9DU) <br>
 
 [APRENDA de UMA VEZ POR TODAS a operar uma EMPILHADEIRA](https://www.youtube.com/watch?v=FYrfs8OyecY) - [[BASE]] <br>
+[Alavancas da empilhadeira Yale](https://www.youtube.com/watch?v=3X3EBaoUFzw) <br>
 [Como Operar Empilhadeira - Alavancas](https://www.youtube.com/watch?v=Jdj_-EUE-RQ) - [[BASE]] <br>
 
 [Como operar Empilhadeira](https://www.youtube.com/watch?v=Y0XrLHJbCjs) <br>
