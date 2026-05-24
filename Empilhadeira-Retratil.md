@@ -8,6 +8,7 @@
 [Como operar empilhadeira elétrica retrátil, Controles e funções PARTE 1](https://www.youtube.com/watch?v=2mhCKsW7DlU) <br>
 [Como operar empilhadeira elétrica retrátil Parte 2](https://www.youtube.com/watch?v=77PFAu37GEE) <br>
 [Aula prática empilhamento de cargas com empilhadeira elétrica de mastro retrátil.](https://www.youtube.com/watch?v=kmUPlBJF2UY) <br>
+[Como Operar Empilhadeira Retrátil STILL FM-X 17/20 | Guia Completo](https://www.youtube.com/watch?v=bkSLBVtJ_ms) <br>
 
 [Noção de ESPAÇO com Empilhadeira Retrátil STILL](https://www.youtube.com/watch?v=K6hf8RmYLU4) <br>
 [Mais um dia de logística - manobras com empilhadeira retrátil](https://www.youtube.com/watch?v=aFav1DSpG5Y) <br>
@@ -17,4 +18,5 @@
 [Como BAIXAR PALETE do Aéreo Empilhadeira Still](https://www.youtube.com/watch?v=y2Z6aNT20Ek) - [[BASE]] <br>
 [Como BAIXAR um PALETE com EMPILHADEIRA Elétrica?](https://www.youtube.com/watch?v=M08ZzAFKkfI) - [[BASE]] <br>
 [Empilhadeira retrátil empilhando pallet em lugar apertado](https://www.youtube.com/watch?v=a2rIyHDH6NY) <br>
+
 
