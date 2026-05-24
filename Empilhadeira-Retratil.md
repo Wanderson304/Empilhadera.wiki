@@ -1,9 +1,14 @@
 **Empilhadeira Retratil**
 
 [Apresentação Empilhadeira Retrátil STILL FMX17](https://www.youtube.com/watch?v=OPwHo8_dIoc) - [[BASE]] <br>
-[Apresentação Empilhadeira elétrica retrátil Still FMX 20 NG](https://www.youtube.com/watch?v=cyB9npgL_cU) - [[BASE]] <br>
+[Apresentação Empilhadeira elétrica retrátil Still FMX 20 NG - Nova](https://www.youtube.com/watch?v=cyB9npgL_cU) - [[BASE]] <br>
 
 [Check List, comandos e operação com a Empilhadeira elétrica Retrátil](https://www.youtube.com/watch?v=WYl31WgdFCU) <br>
+[Aprenda os Comandos - Empilhadeira Elétrica Torre Retrátil](https://www.youtube.com/watch?v=UADtpdtlbBY) <br>
+
+[Noção de ESPAÇO com Empilhadeira Retrátil STILL](https://www.youtube.com/watch?v=K6hf8RmYLU4) <br>
+[Como Pegar um palet com a empilhadeira elétrica sem erro](https://www.youtube.com/watch?v=cokERv5-ZMI) - [BASE]] <br>
 [Mais um dia de logística - manobras com empilhadeira retrátil](https://www.youtube.com/watch?v=aFav1DSpG5Y) <br>
 [Dica para operador de empilhadeira retratril em barracão grande | Homem Máquina](https://www.youtube.com/watch?v=lEPlhWSnpUI) <br>
 [Como BAIXAR PALETE do Aéreo Empilhadeira Still](https://www.youtube.com/watch?v=y2Z6aNT20Ek) - [[BASE]] <br>
+
