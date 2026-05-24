@@ -12,6 +12,9 @@
 [Comandos da Empilhadeira](https://www.youtube.com/watch?v=V4HEXn9PrU4) <br>
 [Como operar Empilhadeira II](https://www.youtube.com/watch?v=Y0XrLHJbCjs) <br>
 
+[Curso de Operador de Empilhadeira](https://www.youtube.com/watch?v=ZrGL_--0zow) <br>
+[Curso de Operador de Empilhadeira II](hhttps://www.youtube.com/watch?v=Q64JC7uHC2E) <br>
+
 [Primeiros exercícios - Curso Operador de Empilhadeira I Parte 01](https://www.youtube.com/watch?v=TPlZnR4zMzM) <br>
 [Exercícios Curso Operador de Empilhadeira/Parte 2 + Troca do Gás](https://www.youtube.com/watch?v=w5GowRlSf3c) <br>
 [Organizando Paletes de Coca-Cola com Empilhadeira | Rotina Real de Operador](https://www.youtube.com/watch?v=29_sYCCHvgY) <br>
