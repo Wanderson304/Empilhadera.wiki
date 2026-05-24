@@ -1,5 +1,8 @@
 **Empilhadeira a Gás**
 
+[Check List da Empilhadeira Verificação diária do Operador](https://www.youtube.com/watch?v=9mpgd5R7eRk) <br>
+[Check List de empilhadeira | RDL CURSOS E TREINAMENTOS](https://www.youtube.com/watch?v=U_a6qRmt9DU) <br>
+
 [APRENDA de UMA VEZ POR TODAS a operar uma EMPILHADEIRA](https://www.youtube.com/watch?v=FYrfs8OyecY) - [[BASE]] <br>
 [Como Operar Empilhadeira - Alavancas](https://www.youtube.com/watch?v=Jdj_-EUE-RQ) - [[BASE]] <br>
 
