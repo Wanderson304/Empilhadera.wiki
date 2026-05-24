@@ -1,6 +1,7 @@
 **Sites e Blogs**
 
-[Canal do Empilhador](https://www.youtube.com/@canaldoempilhador) - Dicas sobre empilhadeira <br>
-[Homem Maquina](https://www.youtube.com/@HomemMaquina) - Dicas sobre empilhadeira <br>
+[Canal do Empilhador](https://www.youtube.com/@canaldoempilhador) - Dicas sobre empilhadeira Retratil <br>
+[Homem Maquina](https://www.youtube.com/@HomemMaquina) - Dicas sobre empilhadeira Retratil <br>
 [Movcarga](https://www.youtube.com/@Movcarga) - Dicas sobre empilhadeira <br>
-[OPERADOR STILL FM-X20](https://www.youtube.com/@OPERADORSTILLstillFM-X20) <br>
+[OPERADOR STILL FM-X20](https://www.youtube.com/@OPERADORSTILLstillFM-X20) - Dicas sobre empilhadeira Retratil <br>
+[CAPACITAR OPERADORES](https://www.youtube.com/@capacitar_operadores) - Dicas sobre empilhadeira a Gas <br>
