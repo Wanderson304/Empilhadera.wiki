@@ -7,6 +7,7 @@
 [Como fazer baliza com empilhadeira](https://www.youtube.com/watch?v=y-7hds9vu1o) - [[BASE]] <br>
 [Como Passar em Um Teste Para Operador de Empilhadeira I](https://www.youtube.com/watch?v=-oGKCmewVrM) - [[BASE]] <br>
 [Como passar em teste para Operador de Empilhadeira II](https://www.youtube.com/watch?v=wUBsWEMbyeg) <br>
+[Dicas pra vc passar na entrevista para operador de empilhadeira](https://www.youtube.com/watch?v=8LjjOoqZAPc) <br>
 
 **Retrátil**
 
