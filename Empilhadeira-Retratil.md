@@ -7,7 +7,7 @@
 [Aprenda os Comandos - Empilhadeira Elétrica Torre Retrátil](https://www.youtube.com/watch?v=UADtpdtlbBY) <br>
 
 [Noção de ESPAÇO com Empilhadeira Retrátil STILL](https://www.youtube.com/watch?v=K6hf8RmYLU4) <br>
-[Como Pegar um palet com a empilhadeira elétrica sem erro](https://www.youtube.com/watch?v=cokERv5-ZMI) - [BASE]] <br>
+[Como Pegar um palet com a empilhadeira elétrica sem erro](https://www.youtube.com/watch?v=cokERv5-ZMI) - [[BASE]] <br>
 [Mais um dia de logística - manobras com empilhadeira retrátil](https://www.youtube.com/watch?v=aFav1DSpG5Y) <br>
 [Dica para operador de empilhadeira retratril em barracão grande | Homem Máquina](https://www.youtube.com/watch?v=lEPlhWSnpUI) <br>
 [Como BAIXAR PALETE do Aéreo Empilhadeira Still](https://www.youtube.com/watch?v=y2Z6aNT20Ek) - [[BASE]] <br>
