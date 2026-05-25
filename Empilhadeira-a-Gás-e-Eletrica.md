@@ -14,7 +14,9 @@
 [APRENDA de UMA VEZ POR TODAS a operar uma EMPILHADEIRA](https://www.youtube.com/watch?v=FYrfs8OyecY) - [[BASE]] <br>
 [PONTO DE REFERENCIA EMPILHADEIRA A GAS](https://www.youtube.com/watch?v=j8OriUhikO8) - [[BASE]] <br>
 [Empilhadeira a gás, quando realmente devemos usar o freio de serviço!](https://www.youtube.com/watch?v=8uzKNrbW4Lk) - [[BASE]] <br>
+
 [Como que funciona os pedais da empilhadeira!](https://www.youtube.com/watch?v=r0WsKQSnmG8) - [[BASE]] <br>
+[Como que funciona os pedais da empilhadeira Toyota](https://www.youtube.com/watch?v=uH9O-RMyI8s) <br>
 
 [Alavancas da empilhadeira Yale](https://www.youtube.com/watch?v=3X3EBaoUFzw) <br>
 [Como Operar Empilhadeira - Alavancas](https://www.youtube.com/watch?v=Jdj_-EUE-RQ) - [[BASE]] <br>
