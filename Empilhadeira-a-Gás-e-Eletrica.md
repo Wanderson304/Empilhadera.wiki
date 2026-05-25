@@ -1,4 +1,4 @@
-**Empilhadeira a Gás**
+**Empilhadeira a Gás e Eletrica**
 
 [APRENDA FAZER O CHECK LIST EM EMPILHADEIRA](https://www.youtube.com/watch?v=lDUYTn7L8qA) <br>
 [Check List da Empilhadeira Verificação diária do Operador](https://www.youtube.com/watch?v=9mpgd5R7eRk) <br>
