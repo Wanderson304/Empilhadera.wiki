@@ -47,9 +47,10 @@
 
 [Baliza na empilhadeira](https://www.youtube.com/watch?v=vWqtMxi213o) <br>
 
-**Movimento de Palet**
+**Operação com Palet**
 
 [Empilhadeira a gás, duas formas de colocar o palite na carreta￼](https://www.youtube.com/watch?v=l7crCbnjayA) <br>
+[empilhadeira a gás, descarregando carreta de placa solar](https://www.youtube.com/watch?v=O2ugZDsy-jA) <br>
 
 
 
