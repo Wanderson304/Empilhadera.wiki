@@ -9,6 +9,7 @@
 
 **Geral**
 
+[Tipos de empilhaderias](https://www.youtube.com/watch?v=4GHqTwIHW9Q) - [[BASE]] <br>
 [O que TODO iniciante na EMPILHADEIRA faz errado (e não percebe)](https://www.youtube.com/watch?v=aOCvkUkiN_s) <br>
 [APRENDA de UMA VEZ POR TODAS a operar uma EMPILHADEIRA](https://www.youtube.com/watch?v=FYrfs8OyecY) - [[BASE]] <br>
 [PONTO DE REFERENCIA EMPILHADEIRA A GAS](https://www.youtube.com/watch?v=j8OriUhikO8) - [[BASE]] <br>
