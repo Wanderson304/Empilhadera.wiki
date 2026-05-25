@@ -46,6 +46,7 @@
 **Baliza**
 
 [Baliza na empilhadeira](https://www.youtube.com/watch?v=vWqtMxi213o) <br>
+[Dicas importantes para passar no Teste de empilhadeira](https://www.youtube.com/shorts/EC7zYDUcfFs) <br>
 
 **Operação com Palet**
 
