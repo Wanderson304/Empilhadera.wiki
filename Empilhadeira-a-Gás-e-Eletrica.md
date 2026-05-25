@@ -28,7 +28,8 @@
 [Como Operar Empilhadeira Hyster Monotrol , Controles , Funções e Partida](https://www.youtube.com/watch?v=VE-XuN51W2Y) - [[BASE]] <br>
 [Comandos da Empilhadeira I](https://www.youtube.com/watch?v=V4HEXn9PrU4) <br>
 [Como operar Empilhadeira II](https://www.youtube.com/watch?v=Y0XrLHJbCjs) <br>
-[Como Operar Empilhadeira / Hyster 50](https://www.youtube.com/watch?v=Z18lY1h80OM) <br>
+[Como Operar Empilhadeira / Hyster 50](https://www.youtube.com/watch?v=Z18lY1h80OM) - [[BASE]] <br>
+[Como Operar Empilhadeira / Hyster com freio de mão de alavanca](https://www.youtube.com/watch?v=VE-XuN51W2Y) - [[BASE]] <br>
 
 [Curso de Operador de Empilhadeira](https://www.youtube.com/watch?v=ZrGL_--0zow) <br>
 [Curso de Operador de Empilhadeira II](https://www.youtube.com/watch?v=Q64JC7uHC2E) <br>
