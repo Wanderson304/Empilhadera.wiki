@@ -36,6 +36,7 @@
 
 [Curso de Operador de Empilhadeira](https://www.youtube.com/watch?v=ZrGL_--0zow) <br>
 [Curso de Operador de Empilhadeira II](https://www.youtube.com/watch?v=Q64JC7uHC2E) <br>
+[PEDAL DE RAMPA l EMPILHADEIRA](https://www.youtube.com/watch?v=pOWtmOxpEG4) <br>
 
 [Primeiros exercícios - Curso Operador de Empilhadeira I Parte 01](https://www.youtube.com/watch?v=TPlZnR4zMzM) <br>
 [Exercícios Curso Operador de Empilhadeira/Parte 2 + Troca do Gás](https://www.youtube.com/watch?v=w5GowRlSf3c) <br>
