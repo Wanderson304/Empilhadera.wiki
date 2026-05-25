@@ -7,6 +7,7 @@
 [Check List de empilhadeira | RDL CURSOS E TREINAMENTOS](https://www.youtube.com/watch?v=U_a6qRmt9DU) <br>
 [Check list Completo Empilhadeira l MOVCARGA TREINAMENTOS](https://www.youtube.com/watch?v=kJaXhTuaclo) - [[BASE]] <br>
 [CHECK LIST EMPILHADEIRA HYSTER/ OPERADOR](https://www.youtube.com/watch?v=FER6ZN02xJI) <br>
+[Conferência de Empilhadeira - Full](https://www.youtube.com/watch?v=odsl49r3Ejk) <br>
 
 **Geral**
 
