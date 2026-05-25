@@ -12,6 +12,7 @@
 [O que TODO iniciante na EMPILHADEIRA faz errado (e não percebe)](https://www.youtube.com/watch?v=aOCvkUkiN_s) <br>
 [APRENDA de UMA VEZ POR TODAS a operar uma EMPILHADEIRA](https://www.youtube.com/watch?v=FYrfs8OyecY) - [[BASE]] <br>
 [PONTO DE REFERENCIA EMPILHADEIRA A GAS](https://www.youtube.com/watch?v=j8OriUhikO8) - [[BASE]] <br>
+[Empilhadeira a gás, quando realmente devemos usar o freio de serviço!](https://www.youtube.com/watch?v=8uzKNrbW4Lk) - [[BASE]] <br>
 
 [Alavancas da empilhadeira Yale](https://www.youtube.com/watch?v=3X3EBaoUFzw) <br>
 [Como Operar Empilhadeira - Alavancas](https://www.youtube.com/watch?v=Jdj_-EUE-RQ) - [[BASE]] <br>
@@ -34,3 +35,6 @@
 **Baliza**
 
 [Baliza na empilhadeira](https://www.youtube.com/watch?v=vWqtMxi213o) <br>
+
+
+
