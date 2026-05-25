@@ -1,9 +1,13 @@
 **Empilhadeira a Gás e Eletrica**
 
+**Check List**
+
 [APRENDA FAZER O CHECK LIST EM EMPILHADEIRA](https://www.youtube.com/watch?v=lDUYTn7L8qA) <br>
 [Check List da Empilhadeira Verificação diária do Operador](https://www.youtube.com/watch?v=9mpgd5R7eRk) <br>
 [Check List de empilhadeira | RDL CURSOS E TREINAMENTOS](https://www.youtube.com/watch?v=U_a6qRmt9DU) <br>
 [Check list Completo Empilhadeira l MOVCARGA TREINAMENTOS](https://www.youtube.com/watch?v=kJaXhTuaclo) - [[BASE]] <br>
+
+**Geral**
 
 [O que TODO iniciante na EMPILHADEIRA faz errado (e não percebe)](https://www.youtube.com/watch?v=aOCvkUkiN_s) <br>
 [APRENDA de UMA VEZ POR TODAS a operar uma EMPILHADEIRA](https://www.youtube.com/watch?v=FYrfs8OyecY) - [[BASE]] <br>
