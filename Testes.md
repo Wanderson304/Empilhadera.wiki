@@ -9,6 +9,7 @@
 [Como Passar em Um Teste Para Operador de Empilhadeira I](https://www.youtube.com/watch?v=-oGKCmewVrM) - [[BASE]] <br>
 [Como passar em teste para Operador de Empilhadeira II](https://www.youtube.com/watch?v=wUBsWEMbyeg) <br>
 [Dicas pra vc passar na entrevista para operador de empilhadeira](https://www.youtube.com/watch?v=8LjjOoqZAPc) <br>
+[Dica de baliza com empilhadeira carregada](https://www.youtube.com/shorts/EC7zYDUcfFs) - [[BASE]] <br>
 
 **Retrátil**
 
