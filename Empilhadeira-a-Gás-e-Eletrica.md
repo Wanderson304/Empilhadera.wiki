@@ -16,6 +16,7 @@
 [Como que funciona os comandos - Empilhadeira Hyster 50](https://www.youtube.com/watch?v=Z18lY1h80OM&t=35s) - [[BASE]] <br>
 [Como que funciona os comandos - Empilhadeira Hyster](https://www.youtube.com/watch?v=VE-XuN51W2Y) - [[BASE]] <br>
 [Como que funciona os comandos - Empilhadeira Toyota](https://www.youtube.com/watch?v=uH9O-RMyI8s) - [[BASE]] <br>
+[Como que funciona os comandos - Empilhadeira Toyota II](https://www.youtube.com/watch?v=uH9O-RMyI8s) - [[BASE]] <br>
 
 [O que TODO iniciante na EMPILHADEIRA faz errado (e não percebe)](https://www.youtube.com/watch?v=aOCvkUkiN_s) <br>
 [APRENDA de UMA VEZ POR TODAS a operar uma EMPILHADEIRA](https://www.youtube.com/watch?v=FYrfs8OyecY) - [[BASE]] <br>
