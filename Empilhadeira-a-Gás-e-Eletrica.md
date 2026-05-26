@@ -55,12 +55,13 @@
 [Baliza na empilhadeira](https://www.youtube.com/watch?v=vWqtMxi213o) <br>
 [Dicas importantes para passar no Teste de empilhadeira](https://www.youtube.com/shorts/EC7zYDUcfFs) <br>
 
-**Operação com Palet**
+**Operações**
 
 [Operações Erradas e Certas](https://www.youtube.com/watch?v=s-xqG3T_Zco) <br>
 [Empilhadeira a gás, duas formas de colocar o palite na carreta￼](https://www.youtube.com/watch?v=l7crCbnjayA) <br>
 [empilhadeira a gás, descarregando carreta de placa solar](https://www.youtube.com/watch?v=O2ugZDsy-jA) <br>
 [Empilhadeira a gás, descarregando carreta Sider, garrafas de água](https://www.youtube.com/watch?v=UqGrXu_-Gis) <br>
+[Empilhadeira a gás, primeira vez carregamento de cimento!!](https://www.youtube.com/watch?v=h4D7gs84I7A) <br>
 
 
 
