@@ -16,3 +16,9 @@
 **Retrátil**
 
 ????
+
+**Geral**
+
+[SENAI Curso Operador de Empilhadeira](https://www.youtube.com/watch?v=2NybY901M0I&list=PLWHHoKsEpYr2OXfhp6O3bECHCw6wo3SDn&index=1) <br>
+[O melhor Curso de Operador de Empilhadeira](https://www.youtube.com/watch?v=daglz5btxzg&list=PLWHHoKsEpYr2OXfhp6O3bECHCw6wo3SDn&index=2) <br>
+
