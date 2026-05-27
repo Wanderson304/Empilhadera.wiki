@@ -1,4 +1,4 @@
-**Empilhadeira a Gás e Eletrica**
+**Empilhadeira a Gás**
 
 **Check List**
 
