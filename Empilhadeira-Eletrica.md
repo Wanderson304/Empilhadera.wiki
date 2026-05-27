@@ -1,4 +1,4 @@
-**Empilhadeira a Eletrica**
+**Empilhadeira Eletrica**
 
 **Checklist**
 
