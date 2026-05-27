@@ -9,6 +9,7 @@
 [Aula teórica de Reach Stacker para Iniciantes | Parte 1](https://www.youtube.com/watch?v=ejdzgy0vrkw) <br>
 [Aula Prática do Curso de Reach Stacker](https://www.youtube.com/watch?v=aht0Lp-Aauw) <br>
 [Empilhadeira de Grande Porte - Kalmar Gloria Reachstacker](https://www.youtube.com/watch?v=JmaQR6dmtA8) <br>
+[Operando Reach Stacker](https://www.youtube.com/watch?v=bm_4V_OsS6Q) <br>
 
 [Reach Stacker na prática: aula completa + check-list com instrutor. Empilhadeira de Grande Porte](https://www.youtube.com/watch?v=_VSeHJVJxD4) <br>
 [CURSO OPERADOR DE EMPILHADEIRA DE GRANDE PORTE A TEREX NA PRÁTICA](https://www.youtube.com/watch?v=jdJYUxt1fNI) <br>
