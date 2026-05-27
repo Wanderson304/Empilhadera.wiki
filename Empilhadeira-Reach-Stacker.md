@@ -14,7 +14,7 @@
 
 **Geral**
 
-????
+[Série de videos - treinamento Reach Stacker](https://www.youtube.com/watch?v=HOlI_G7mxbU&list=PLIatosaboP0Bx8vZ8kRRjmb6rr2HZ3O6-) <br>
 
 **Operações**
 
