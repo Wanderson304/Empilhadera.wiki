@@ -31,6 +31,7 @@
 
 **Sites e Blogs&**
 
+[Grupo incatep](https://www.grupoincatep.com.br/) <br>
 [Alamteclogistica](https://alamteclogistica.com.br) - Treinamentos <br>
 [ASM treinamentos](https://asmtreinamentos.com.br/) - Treinamentos <br>
 
