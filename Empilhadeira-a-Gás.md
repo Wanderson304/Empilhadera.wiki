@@ -77,6 +77,9 @@
 **Mecânica**
 
 [Curso mecânica de Empilhadeira](https://www.polofasulpechincha.com.br/curso/mecanica-de-empilhadeira#formularioCadastro) <br>
+[Diagnóstico de Falhas em Empilhadeira a Combustão](https://www.youtube.com/watch?v=qM47uy7y4FU) <br>
+[Aulão de Mecânica de Empilhadeira!!!](https://www.youtube.com/watch?v=UczuDsrL4W0) <br>
+[Série mecânica de empilhadeira](https://www.youtube.com/watch?v=nSrnQQC2vDY&list=PLPmJ4NtBybzvjMCIir6jHMwNsmLc0wDz5) <br>
 
 [Como Trocar o gás da Empilhadeira](https://www.youtube.com/shorts/cZgTMMu7e4s) <br>
 [Como fazer a troca segura do gás da empilhadeira](https://www.youtube.com/watch?v=QJuhzCRS5C8) <br>
