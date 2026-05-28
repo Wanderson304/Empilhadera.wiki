@@ -1,3 +1,3 @@
 **Escolas**
 
-[Instituto Treni](https://www.institutotreni.com.br/) <br>
+[Instituto Treni](https://www.institutotreni.com.br/) - Cursos de NR <br>
