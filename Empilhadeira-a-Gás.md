@@ -70,6 +70,7 @@
 [Empilhadeira a gás, primeira vez carregamento de cimento!!](https://www.youtube.com/watch?v=h4D7gs84I7A) <br>
 [Obstáculo - passar por porta pequena com carga larga](https://www.youtube.com/shorts/MkaMeLlKah0) <br>
 [Pegar um Palet de serveja](https://www.youtube.com/shorts/v3czkiDHQRY) <br>
+[Empilhamento de cerveja](https://www.youtube.com/shorts/kbyn_G-MX_I) <br>
 
 
 
