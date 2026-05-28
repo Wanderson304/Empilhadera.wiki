@@ -24,7 +24,6 @@
 [PONTO DE REFERENCIA EMPILHADEIRA A GAS](https://www.youtube.com/watch?v=j8OriUhikO8) - [[BASE]] <br>
 [Empilhadeira a gás, quando realmente devemos usar o freio de serviço!](https://www.youtube.com/watch?v=8uzKNrbW4Lk) - [[BASE]] <br>
 
-[Empilhadeira a gás, como alinhar a torre da empilhadeira](https://www.youtube.com/watch?v=arizvxPT88s) - [[BASE]] <br>
 [Qual a função dos pedais das empilhadeiras?](https://www.youtube.com/shorts/Xb6bW9310EA) - [[BASE]] <br>
 [Como que funciona os pedais da empilhadeira!](https://www.youtube.com/watch?v=r0WsKQSnmG8) - [[BASE]] <br>
 [Como que funciona os pedais da empilhadeira Toyota](https://www.youtube.com/watch?v=uH9O-RMyI8s) - [[BASE]] <br>
@@ -65,6 +64,7 @@
 
 **Operações**
 
+[Como alinhar a torre da empilhadeira](https://www.youtube.com/watch?v=arizvxPT88s) - [[BASE]] <br>
 [Operações Erradas e Certas](https://www.youtube.com/watch?v=s-xqG3T_Zco) <br>
 [Empilhadeira a gás, duas formas de colocar o palite na carreta￼](https://www.youtube.com/watch?v=l7crCbnjayA) <br>
 [empilhadeira a gás, descarregando carreta de placa solar](https://www.youtube.com/watch?v=O2ugZDsy-jA) <br>
