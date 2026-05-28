@@ -76,13 +76,19 @@
 
 **Mecânica**
 
+[Curso mecânica de Empilhadeira](https://www.polofasulpechincha.com.br/curso/mecanica-de-empilhadeira#formularioCadastro) <br>
+
 [Como Trocar o gás da Empilhadeira](https://www.youtube.com/shorts/cZgTMMu7e4s) <br>
 [Como fazer a troca segura do gás da empilhadeira](https://www.youtube.com/watch?v=QJuhzCRS5C8) <br>
 [Troca do Cilindro de Gás](https://www.youtube.com/watch?v=Aw848mgymbU) <br>
 [Como trocar o filtro de gás da empilhadeira](https://www.youtube.com/watch?v=rZjwvExLPf8) <br>
 
-[MOTOR TOYOTA 4Y NA PRÁTICA: VEJA TUDO SOBRE A TOYOTA 8FG25B!](https://www.youtube.com/watch?v=ICpMLnOhgjs) <br>
+[Manutenção preventiva da empilhadeira passo a passo](https://www.youtube.com/watch?v=RaJI1o8vxMY) <br>
 [Empilhadeira - Manutenção preventiva, Dicas sobre prevenção](https://www.youtube.com/watch?v=f6mLUj63QRk) <br>
+[MOTOR TOYOTA 4Y NA PRÁTICA: VEJA TUDO SOBRE A TOYOTA 8FG25B!](https://www.youtube.com/watch?v=ICpMLnOhgjs) <br>
+[Revisão preventiva da empilhadeira Toyota](https://www.youtube.com/watch?v=_apDdNtpnJI) <br>
+
+
 [Dicas de Manutenção de Empilhadeiras Hyster](https://www.youtube.com/watch?v=SF---6D9oag) <br>
 [Manutenção Preventiva I Como engraxar as Empilhadeiras](https://www.youtube.com/watch?v=ND6-4SQhTBw) <br>
 [Manutenção preventiva (lubrificação e inspeção do sistema de freios)](https://www.youtube.com/watch?v=gPLsVNbcgx4) <br>
@@ -91,8 +97,8 @@
 [Como fazer manutenção NOS FREIOS DA EMPILHADEIRA](https://www.youtube.com/watch?v=m5IWfDBYbcI) <br>
 [Manutenção na parte do freio da empilhadeira Toyota 2,5 tonelada](https://www.youtube.com/watch?v=GVcod77oiL8) <br>
 [Regulagem e manutenção no sistema de freio da empilhadeira Toyota 2,5 tonelada](https://www.youtube.com/watch?v=bGkkgedNL8A) <br>
-[]() <br>
-[]() <br>
+[Como Inspecionar o óleo da empilhadeira. Aula grátis](https://www.youtube.com/watch?v=B0rLDgiar5Q) <br>
+[Como inspecionar e completar o Líquido de Arrefecimento da Empilhadeira](https://www.youtube.com/watch?v=33D3qMpK1c4) <br>
 
 
 
