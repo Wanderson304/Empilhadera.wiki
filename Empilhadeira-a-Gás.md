@@ -52,7 +52,9 @@
 [Organizando Paletes de Coca-Cola com Empilhadeira | Rotina Real de Operador](https://www.youtube.com/watch?v=29_sYCCHvgY) <br>
 [Como fazer baliza com empilhadeira](https://www.youtube.com/watch?v=y-7hds9vu1o) - [[BASE]] <br>
 [Como Subir e Descer Rampas com Empilhadeira | Dica de Operador](https://www.youtube.com/watch?v=dDuftnqS8yM) <br>
+
 [Ajustar o palet no caminhão para o garfo entrar todo](https://www.youtube.com/shorts/DbZNVu7i2Lc) - [[BASE]] <br>
+[Ajustar palet no caminhão](https://www.youtube.com/shorts/B7tKmenzw9Q) <br>
 
 **Baliza**
 
