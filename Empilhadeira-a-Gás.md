@@ -24,6 +24,7 @@
 [PONTO DE REFERENCIA EMPILHADEIRA A GAS](https://www.youtube.com/watch?v=j8OriUhikO8) - [[BASE]] <br>
 [Empilhadeira a gás, quando realmente devemos usar o freio de serviço!](https://www.youtube.com/watch?v=8uzKNrbW4Lk) - [[BASE]] <br>
 
+[Empilhadeira a gás, como alinhar a torre da empilhadeira](https://www.youtube.com/watch?v=arizvxPT88s) - [[BASE]] <br>
 [Qual a função dos pedais das empilhadeiras?](https://www.youtube.com/shorts/Xb6bW9310EA) - [[BASE]] <br>
 [Como que funciona os pedais da empilhadeira!](https://www.youtube.com/watch?v=r0WsKQSnmG8) - [[BASE]] <br>
 [Como que funciona os pedais da empilhadeira Toyota](https://www.youtube.com/watch?v=uH9O-RMyI8s) - [[BASE]] <br>
@@ -72,6 +73,27 @@
 [Obstáculo - passar por porta pequena com carga larga](https://www.youtube.com/shorts/MkaMeLlKah0) <br>
 [Pegar um Palet de serveja](https://www.youtube.com/shorts/v3czkiDHQRY) <br>
 [Empilhamento de cerveja](https://www.youtube.com/shorts/kbyn_G-MX_I) <br>
+
+**Mecânica**
+
+[Como Trocar o gás da Empilhadeira](https://www.youtube.com/shorts/cZgTMMu7e4s) <br>
+[Como fazer a troca segura do gás da empilhadeira](https://www.youtube.com/watch?v=QJuhzCRS5C8) <br>
+[Troca do Cilindro de Gás](https://www.youtube.com/watch?v=Aw848mgymbU) <br>
+[Como trocar o filtro de gás da empilhadeira](https://www.youtube.com/watch?v=rZjwvExLPf8) <br>
+
+[MOTOR TOYOTA 4Y NA PRÁTICA: VEJA TUDO SOBRE A TOYOTA 8FG25B!](https://www.youtube.com/watch?v=ICpMLnOhgjs) <br>
+[Empilhadeira - Manutenção preventiva, Dicas sobre prevenção](https://www.youtube.com/watch?v=f6mLUj63QRk) <br>
+[Dicas de Manutenção de Empilhadeiras Hyster](https://www.youtube.com/watch?v=SF---6D9oag) <br>
+[Manutenção Preventiva I Como engraxar as Empilhadeiras](https://www.youtube.com/watch?v=ND6-4SQhTBw) <br>
+[Manutenção preventiva (lubrificação e inspeção do sistema de freios)](https://www.youtube.com/watch?v=gPLsVNbcgx4) <br>
+[Manutenção preventiva empilhadeira H50FT](https://www.youtube.com/watch?v=5bfXr1cMvTY) <br>
+
+[Como fazer manutenção NOS FREIOS DA EMPILHADEIRA](https://www.youtube.com/watch?v=m5IWfDBYbcI) <br>
+[Manutenção na parte do freio da empilhadeira Toyota 2,5 tonelada](https://www.youtube.com/watch?v=GVcod77oiL8) <br>
+[Regulagem e manutenção no sistema de freio da empilhadeira Toyota 2,5 tonelada](https://www.youtube.com/watch?v=bGkkgedNL8A) <br>
+[]() <br>
+[]() <br>
+
 
 
 
