@@ -1,5 +1,6 @@
 **Sites e Blogs**
 
+[Anopem](https://anopem.com.br/) - Portal do Operador de Máquinas pesadas <br>
 [Canal do Empilhador](https://www.youtube.com/@canaldoempilhador) - Dicas sobre empilhadeira Retratil <br>
 [Homem Maquina](https://www.youtube.com/@HomemMaquina) - Dicas sobre empilhadeira Retratil - [[BASE]] <br>
 [Movcarga](https://www.youtube.com/@Movcarga) - Dicas sobre empilhadeira <br>
