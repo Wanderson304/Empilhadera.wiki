@@ -92,7 +92,6 @@
 [MOTOR TOYOTA 4Y NA PRÁTICA: VEJA TUDO SOBRE A TOYOTA 8FG25B!](https://www.youtube.com/watch?v=ICpMLnOhgjs) <br>
 [Revisão preventiva da empilhadeira Toyota](https://www.youtube.com/watch?v=_apDdNtpnJI) <br>
 
-
 [Dicas de Manutenção de Empilhadeiras Hyster](https://www.youtube.com/watch?v=SF---6D9oag) <br>
 [Manutenção Preventiva I Como engraxar as Empilhadeiras](https://www.youtube.com/watch?v=ND6-4SQhTBw) <br>
 [Manutenção preventiva (lubrificação e inspeção do sistema de freios)](https://www.youtube.com/watch?v=gPLsVNbcgx4) <br>
