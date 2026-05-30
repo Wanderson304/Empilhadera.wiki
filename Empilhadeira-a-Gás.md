@@ -38,6 +38,7 @@
 [Como operar Empilhadeira II](https://www.youtube.com/watch?v=Y0XrLHJbCjs) <br>
 [Como Operar Empilhadeira / Hyster 50](https://www.youtube.com/watch?v=Z18lY1h80OM) - [[BASE]] <br>
 [Como Operar Empilhadeira / Hyster com freio de mão de alavanca](https://www.youtube.com/watch?v=VE-XuN51W2Y) - [[BASE]] <br>
+[Empilhadeira Hyster Série A](https://www.youtube.com/watch?v=SqJzSYdsLfU) <br>
 
 [Operando Empilhadeira Toyota: Organizando o depósito | Veja na prática!](https://www.youtube.com/watch?v=0RvuHw93itk) <br>
 [Como Operar Empilhadeira Toyota: Dicas Passo a Passo para Iniciantes!](https://www.youtube.com/watch?v=MwvXghqZ9_c) <br>
