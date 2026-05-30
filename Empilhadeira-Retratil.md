@@ -19,5 +19,6 @@
 [Como BAIXAR um PALETE com EMPILHADEIRA Elétrica?](https://www.youtube.com/watch?v=M08ZzAFKkfI) - [[BASE]] <br>
 [Empilhadeira retrátil empilhando pallet em lugar apertado](https://www.youtube.com/watch?v=a2rIyHDH6NY) <br>
 [Como pega palete na empilhadeira retrátil](https://www.youtube.com/watch?v=35s5YuP0P5o&list=PLCiN6whGbcRzqYbhEwrzSSzlnyyW8viRJ) <br>
+[Instrutor Paulo | Operação com a Empilhadeira Elétrica Retrátil](https://www.youtube.com/watch?v=fmQAdlgGWB8) <br>
 
 
