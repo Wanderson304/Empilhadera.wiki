@@ -64,6 +64,7 @@
 
 **Operações**
 
+[Dicas sobre operação com empilhadeira](https://www.youtube.com/watch?v=7K3gjVA_m84) <br>
 [Como alinhar a torre da empilhadeira](https://www.youtube.com/watch?v=arizvxPT88s) - [[BASE]] <br>
 [Operações Erradas e Certas](https://www.youtube.com/watch?v=s-xqG3T_Zco) <br>
 [Empilhadeira a gás, duas formas de colocar o palite na carreta￼](https://www.youtube.com/watch?v=l7crCbnjayA) <br>
