@@ -66,6 +66,7 @@
 
 [Dicas sobre operação com empilhadeira](https://www.youtube.com/watch?v=7K3gjVA_m84) - [[BASE]] <br>
 [O Erro que Todo Operador NOVATO Comete e Acaba Pagando do Bolso!](https://www.youtube.com/watch?v=_Il2yQsOJlA) - [[BASE]] <br>
+[ROTINA REAL: Como é trabalhar de Operador de Empilhadeira](https://www.youtube.com/watch?v=JRMrsfQYf6E) - Arrumando o deposito. <br>
 
 [Como alinhar a torre da empilhadeira](https://www.youtube.com/watch?v=arizvxPT88s) - [[BASE]] <br>
 [Operações Erradas e Certas](https://www.youtube.com/watch?v=s-xqG3T_Zco) <br>
