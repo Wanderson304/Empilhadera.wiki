@@ -59,6 +59,7 @@
 [Ajustar o palet no caminhão para o garfo entrar todo](https://www.youtube.com/shorts/DbZNVu7i2Lc) - [[BASE]] <br>
 [Ajustar palet no caminhão](https://www.youtube.com/shorts/B7tKmenzw9Q) <br>
 [Como retirar um Palet do caminhão](https://www.youtube.com/shorts/oytzmFGoWWc) - [[BASE]] <br>
+[Como puxar e ajustar palite em cima do caminhão](https://www.youtube.com/watch?v=4-ytlD6IBB0) - [[BASE]] <br>
 
 **Baliza**
 
