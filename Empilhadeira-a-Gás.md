@@ -86,6 +86,7 @@
 [Descarregando container](https://www.youtube.com/watch?v=acwUw1qnuSI) <br>
 [Operação descarregando carreta BITREM](https://www.youtube.com/watch?v=b8Y4q0IKk3k) <br>
 [Descarregando palete 1,625 quilo](https://www.youtube.com/watch?v=-eVoQtQA9dw) - [[BASE]] <br>
+[Como descargar un contenedor sin tener una rampa de descarga](https://www.youtube.com/watch?v=J28hOklQDLk) <br>
 
 **Mecânica**
 
