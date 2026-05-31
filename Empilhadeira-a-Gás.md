@@ -83,6 +83,7 @@
 [Descarga e Carga de cimento](https://www.youtube.com/watch?v=h4D7gs84I7A&t=115s) - [[BASE]] <br>
 [Carregando baú com carga muito larga - uso da ré](https://www.youtube.com/watch?v=wJ9A8Vk7_Uk) - [[BASE]] <br>
 [Descarregando container](https://www.youtube.com/watch?v=acwUw1qnuSI) <br>
+[Operação descarregando carreta BITREM](https://www.youtube.com/watch?v=b8Y4q0IKk3k) <br>
 
 **Mecânica**
 
