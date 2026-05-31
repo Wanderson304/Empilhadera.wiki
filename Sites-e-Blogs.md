@@ -12,4 +12,3 @@
 [Profissao operador de empilhadeira](https://www.youtube.com/@empilhadeira13) - Dicas do dia a dia - [[BASE]] <br>
 [Cfomp Internacional](https://www.youtube.com/@escoladomanobrador) - Dicas do dia a dia - [[BASE]] <br>
 [Nego Binha](https://www.youtube.com/@negobinha6519/shorts) - Dicas do dia a dia - [[BASE]] <br>
-[Plantão do busão](https://www.youtube.com/@plantaodobusao) - Dicas do dia a dia - [[BASE]] <br>
