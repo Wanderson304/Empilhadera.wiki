@@ -80,6 +80,7 @@
 [Empilhamento de cerveja](https://www.youtube.com/shorts/kbyn_G-MX_I) <br>
 [Descarga e Carga de cimento](https://www.youtube.com/watch?v=h4D7gs84I7A&t=115s) - [[BASE]] <br>
 [Carregando baú com carga muito larga - uso da ré](https://www.youtube.com/watch?v=wJ9A8Vk7_Uk) - [[BASE]] <br>
+[Descarregando container](https://www.youtube.com/watch?v=acwUw1qnuSI) <br>
 
 **Mecânica**
 
