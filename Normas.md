@@ -14,10 +14,15 @@
 
 **NR-35**
 
+[CURSO NR 35 COMPLETO INTRODUÇÃO](https://www.youtube.com/watch?v=QclDPxHakNY&list=PLPv7xQI6I4EEtzvWfcwv1Jx6rniYR6kvy) <br>
+[Treinamento NR 35 Trabalho](https://www.youtube.com/playlist?list=PLQ-bjYOKcO9uftNSkfnpdam8yZoQaxqbY) <br>
 [NR-36](https://www.institutotreni.com.br/cursos/nr-35-trabalho-em-altura) <br>
 
 **NR-10**
 
+[A Eletricidade - Top Elétrica Cursos](https://www.youtube.com/watch?v=AqtFEE0ftlk&list=PLxEZmQisskOPKSX2NReUIzjcrWc-cnUNy) <br>
+[Curso de NR10 Complementar ](https://www.youtube.com/watch?v=VQULoanMg6s&list=PL7sJzL8NPBTXrtWZXUhz-2yp7_7yyLcvD) <br>
+[Treinamento NR10 - Segurança em Instalações e Serviços com Eletricidade](https://www.youtube.com/watch?v=qimHWEgBaco) <br>
 [NR-10](https://www.udemy.com/course/nr10-basico-seguranca-em-instal-e-serv-em-eletricidade/?srsltid=AfmBOor0wKlSf5ERk1S3onLJyzV6u2IRSo7zk77bTxzAcTbwfQs55_QK) <br>
 
 
