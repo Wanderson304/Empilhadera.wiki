@@ -12,7 +12,7 @@
 
 [NR-6](https://www.institutotreni.com.br/cursos/nr-6-epi-equipamentos-de-protecao-individual) <br>
 
-**NR-35**
+**NR-35 (Básico)**
 
 [CURSO NR 35 COMPLETO INTRODUÇÃO](https://www.youtube.com/watch?v=QclDPxHakNY&list=PLPv7xQI6I4EEtzvWfcwv1Jx6rniYR6kvy) <br>
 [Treinamento NR 35 Trabalho](https://www.youtube.com/playlist?list=PLQ-bjYOKcO9uftNSkfnpdam8yZoQaxqbY) <br>
