@@ -1,5 +1,8 @@
 **Normas**
 
+[Instituto treni](https://www.institutotreni.com.br) - Escola de cursos <br>
+[Inspiraengenharia](https://inspiraengenharia.com.br/) - Escola de cursos <br>
+
 **NR34 - Movimentação de Cargas**
 
 [NR-34 - Movimentação de Cargas](https://www.youtube.com/watch?v=jG0Fl_aZbSM&list=PLbwiAIDzLPWscKDNWiWB4xEp8diKx4_Wc&index=4) - OK<br>
