@@ -12,13 +12,13 @@
 
 [NR-6](https://www.institutotreni.com.br/cursos/nr-6-epi-equipamentos-de-protecao-individual) <br>
 
-**NR-35 (Básico)**
+**NR-35**
 
 [CURSO NR 35 COMPLETO INTRODUÇÃO](https://www.youtube.com/watch?v=QclDPxHakNY&list=PLPv7xQI6I4EEtzvWfcwv1Jx6rniYR6kvy) <br>
 [Treinamento NR 35 Trabalho](https://www.youtube.com/playlist?list=PLQ-bjYOKcO9uftNSkfnpdam8yZoQaxqbY) <br>
 [NR-36](https://www.institutotreni.com.br/cursos/nr-35-trabalho-em-altura) <br>
 
-**NR-10**
+**NR-10 (Básico)**
 
 [A Eletricidade - Top Elétrica Cursos](https://www.youtube.com/watch?v=AqtFEE0ftlk&list=PLxEZmQisskOPKSX2NReUIzjcrWc-cnUNy) <br>
 [Curso de NR10 Complementar ](https://www.youtube.com/watch?v=VQULoanMg6s&list=PL7sJzL8NPBTXrtWZXUhz-2yp7_7yyLcvD) <br>
