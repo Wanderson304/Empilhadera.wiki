@@ -24,6 +24,7 @@
 [A Eletricidade - Top Elétrica Cursos](https://www.youtube.com/watch?v=AqtFEE0ftlk&list=PLxEZmQisskOPKSX2NReUIzjcrWc-cnUNy) - OK <br>
 [Curso de NR10 Complementar ](https://www.youtube.com/watch?v=VQULoanMg6s&list=PL7sJzL8NPBTXrtWZXUhz-2yp7_7yyLcvD) - ... <br>
 [Treinamento NR10 - Segurança em Instalações e Serviços com Eletricidade](https://www.youtube.com/watch?v=qimHWEgBaco) <br>
-[NR-10](https://www.udemy.com/course/nr10-basico-seguranca-em-instal-e-serv-em-eletricidade/?srsltid=AfmBOor0wKlSf5ERk1S3onLJyzV6u2IRSo7zk77bTxzAcTbwfQs55_QK) <br>
+[NR10](https://inspiraengenharia.com.br/courses/nr-35-com-nr-10-ados-individuais-2/lessons/aula-2-nr-35-3/) <br>
+[NR-10](https://www.udemy.com/course/nr10-basico-seguranca-em-instal-e-serv-em-eletricidade/?srsltid=AfmBOor0wKlSf5ERk1S3onLJyzV6u2IRSo7zk77bTxzAcTbwfQs55_QK) - Em observação<br>
 
 
