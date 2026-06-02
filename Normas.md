@@ -16,8 +16,8 @@
 
 [CURSO NR 35 COMPLETO INTRODUÇÃO](https://www.youtube.com/watch?v=QclDPxHakNY&list=PLPv7xQI6I4EEtzvWfcwv1Jx6rniYR6kvy) - OK <br>
 [Treinamento NR 35 Trabalho](https://www.youtube.com/watch?v=GitdDNSYK7E&list=PLQ-bjYOKcO9uftNSkfnpdam8yZoQaxqbY) - OK <br>
-[NR35 - Inspira Engenharia](https://inspiraengenharia.com.br/courses/nr-35-com-nr-10-ados-individuais-2/lessons/aula-1-nr-35-3/) - ... <br>
-[NR-36](https://www.institutotreni.com.br/cursos/nr-35-trabalho-em-altura) <br>
+[NR35 - Inspira Engenharia](https://inspiraengenharia.com.br/courses/nr-35-com-nr-10-ados-individuais-2/lessons/aula-1-nr-35-3/) - OK <br>
+[NR-36](https://www.institutotreni.com.br/cursos/nr-35-trabalho-em-altura) - Em analise <br>
 
 **NR-10**
 
