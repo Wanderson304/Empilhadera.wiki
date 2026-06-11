@@ -29,6 +29,8 @@
 
 **NR18**
 
-[????]() <br>
+[O que é  NR18 ?](https://www.youtube.com/watch?v=_KSNyuKs4PE) <br>
+[NR18 Sengundo o Ministério do Emprego](https://www.gov.br/trabalho-e-emprego/pt-br/acesso-a-informacao/participacao-social/conselhos-e-orgaos-colegiados/comissao-tripartite-partitaria-permanente/normas-regulamentadora/normas-regulamentadoras-vigentes/norma-regulamentadora-no-18-nr-18) <br>
+
 
 
