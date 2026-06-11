@@ -1,6 +1,8 @@
 **Empilhamento caminhão Munck**
 
 [Curso Operador de Caminhão Munck - Civiltec](https://www.civiltec-osasco.com.br/curso-de-operador-de-munck-em-sao-paulo) <br>
+[Curso Operador de Caminhão - SD Trans](https://www.sdtrans.com.br/operador-de-guindauto/) <br>
+
 [Explicando funções das alavancas](https://www.youtube.com/watch?v=GaKaKfe10BA) - [[BASE]] <br>
 [COMO OPERAR UM MUNCK NA PRÁTICA, INICIANTE /Homem Máquina](https://www.youtube.com/watch?v=wovK_ysdbgc) <br>
 [Como Operar o Caminhão Muck: Tutorial](https://www.youtube.com/shorts/uT68O6vi5Lk) <br>
