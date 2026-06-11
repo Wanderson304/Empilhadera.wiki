@@ -1,5 +1,7 @@
 **Empilhamento caminhão Munk**
 
+Status: ❌ ⏳ ✔️
+
 Associado a [Formação Guindaste](https://github.com/Wanderson304/Empilhadera/wiki/Empilhadeira-Guindaste) <br>
 
 [Curso Operador de Caminhão Munck - Civiltec](https://www.civiltec-osasco.com.br/curso-de-operador-de-munck-em-sao-paulo) <br>
@@ -14,8 +16,8 @@ Associado a [Formação Guindaste](https://github.com/Wanderson304/Empilhadera/w
 
 **Certificações**
 
-[NR18]() <br>
-[Curso de Transporte de Cargas Indivisíveis]() <br>
+[NR18]() - ❌ <br>
+[Curso de Transporte de Cargas Indivisíveis]() - ✔️ <br>
 
 Siga Para [Formação Operador de Guindaste](https://github.com/Wanderson304/Empilhadera/wiki/Empilhadeira-Guindaste) <br>
 
