@@ -5,7 +5,7 @@ Status: ❌ ⏳ ✔️
 Associado a [Formação Guindaste](https://github.com/Wanderson304/Empilhadera/wiki/Empilhadeira-Guindaste) <br>
 
 [Curso Operador de Caminhão Munck - Civiltec](https://www.civiltec-osasco.com.br/curso-de-operador-de-munck-em-sao-paulo) <br>
-[Curso Operador de Caminhão - SD Trans](https://www.sdtrans.com.br/operador-de-guindauto/) <br>
+[Curso Operador de Caminhão Munck - SD Trans](https://www.sdtrans.com.br/operador-de-guindauto/) <br>
 
 [Explicando funções das alavancas](https://www.youtube.com/watch?v=GaKaKfe10BA) - [[BASE]] <br>
 [COMO OPERAR UM MUNCK NA PRÁTICA, INICIANTE /Homem Máquina](https://www.youtube.com/watch?v=wovK_ysdbgc) <br>
