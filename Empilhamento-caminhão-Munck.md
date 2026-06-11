@@ -12,6 +12,11 @@ Associado a [Formação Guindaste](https://github.com/Wanderson304/Empilhadera/w
 [Dicas sobre Guindaste Articulado com Joystick Tecnnic - Aprenda como operar esse equipamento](https://www.youtube.com/watch?v=y-sbsYqitYM) <br>
 [CURSO DE OPERADOR DE MUNCK - Como Operar Guindauto Instrutor Daniel Andrade ](https://www.youtube.com/watch?v=aeT5-TEJuH8) <br>
 
+**Certificações**
+
+[NR18]() <br>
+[Curso de Transporte de Cargas Indivisíveis]() <br>
+
 Siga Para [Formação Operador de Guindaste](https://github.com/Wanderson304/Empilhadera/wiki/Empilhadeira-Guindaste) <br>
 
 **Dicas de operação**
