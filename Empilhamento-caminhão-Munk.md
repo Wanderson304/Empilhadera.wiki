@@ -17,7 +17,7 @@ Associado a [Formação Guindaste](https://github.com/Wanderson304/Empilhadera/w
 **Certificações**
 
 [NR18]() - ❌ <br>
-[Curso de Transporte de Cargas Indivisíveis]() - ✔️ <br>
+[Curso de Transporte de Cargas Indivisíveis]() - ❌ <br>
 
 Siga Para [Formação Operador de Guindaste](https://github.com/Wanderson304/Empilhadera/wiki/Empilhadeira-Guindaste) <br>
 
