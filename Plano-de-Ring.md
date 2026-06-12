@@ -18,7 +18,7 @@
 **Outros**
 
 [Vamos elaborar um plano de rigging juntos?!](https://www.youtube.com/watch?v=JVgsvzPDvr0) <br>
-[]() <br>
+[????]() <br>
 
 **Sites e Blogs**
 
