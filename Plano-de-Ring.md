@@ -10,11 +10,15 @@
 [Curso de Plano de Rigging](https://techcon.eng.br/cursos-plano-de-rigging/) <br>
 [????]() <br>
 
-
 **Amarração**
 
 [Amarração de Carga Básico](https://escoladamovimentacao.com.br/curso/amarracao-de-carga-668db4cf9aeb0) <br>
 [Plano de Amarração de Cargas Rodoviárias](https://escoladamovimentacao.com.br/curso/amarracao-de-cargas-rodoviarias-67213ddc9d62e) <br>
+
+**Outros**
+
+[Vamos elaborar um plano de rigging juntos?!](https://www.youtube.com/watch?v=JVgsvzPDvr0) <br>
+[]() <br>
 
 **Sites e Blogs**
 
