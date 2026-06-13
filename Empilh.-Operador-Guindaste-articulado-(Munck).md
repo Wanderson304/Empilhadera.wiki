@@ -20,6 +20,8 @@ Associado a [Formação Guindaste Telescopio](https://github.com/Wanderson304/Em
 [NR18]() - ❌ <br>
 [Curso de Transporte de Cargas Indivisíveis]() - ❌ <br>
 
+[[Obs. Já pode procurar vaga do motorista de caminhão Munck]]
+
 Siga Para [Formação Operador de Guindaste](https://github.com/Wanderson304/Empilhadera/wiki/Empilhadeira-Guindaste) <br>
 
 **Dicas de operação**
