@@ -8,6 +8,8 @@ Associado a [Formação Guindaste Telescopio](https://github.com/Wanderson304/Em
 [Curso Operador de Caminhão Munck - Civiltec](https://www.civiltec-osasco.com.br/curso-de-operador-de-munck-em-sao-paulo) <br>
 [Curso de Operador de Guindaste Articulado](https://movcargatreinamentos.com.br/wp/guindaste-articulado-formacao/) <br>
 
+**Dicas de Operação** 
+
 [Explicando funções das alavancas](https://www.youtube.com/watch?v=GaKaKfe10BA) - [[BASE]] <br>
 [COMO OPERAR UM MUNCK NA PRÁTICA, INICIANTE /Homem Máquina](https://www.youtube.com/watch?v=wovK_ysdbgc) <br>
 [Como Operar o Caminhão Muck: Tutorial](https://www.youtube.com/shorts/uT68O6vi5Lk) <br>
