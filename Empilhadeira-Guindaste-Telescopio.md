@@ -1,4 +1,4 @@
-**Empilhadeira Guindaste**
+**Empilhadeira Guindaste Telescopio**
 
 Associado a [Formação caminhão Munck](https://github.com/Wanderson304/Empilhadera/wiki/Empilhamento-caminh%C3%A3o-Munck) <br>
 
