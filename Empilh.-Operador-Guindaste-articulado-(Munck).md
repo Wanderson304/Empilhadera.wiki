@@ -4,8 +4,9 @@ Status: ❌ ⏳ ✔️
 
 Associado a [Formação Guindaste Telescopio](https://github.com/Wanderson304/Empilhadera/wiki/Empilhadeira-Guindaste-Telescopio) <br>
 
+[Operador de Guindaste – Formação Inicial – 16 horas](https://talisma.seg.br/produto/curso-de-nr-11-nr-12-operador-de-guindaste-formacao-inicial-16-horas/?srsltid=AfmBOoqvbNYt3s6RWSBH2PCbagC7usrghNksQRerkbKH_vOCGDozQoMP) <br>
 [Curso Operador de Caminhão Munck - Civiltec](https://www.civiltec-osasco.com.br/curso-de-operador-de-munck-em-sao-paulo) <br>
-[Curso Operador de Caminhão Munck - SD Trans](https://www.sdtrans.com.br/operador-de-guindauto/) <br>
+[Curso de Operador de Guindaste Articulado](https://movcargatreinamentos.com.br/wp/guindaste-articulado-formacao/) <br>
 
 [Explicando funções das alavancas](https://www.youtube.com/watch?v=GaKaKfe10BA) - [[BASE]] <br>
 [COMO OPERAR UM MUNCK NA PRÁTICA, INICIANTE /Homem Máquina](https://www.youtube.com/watch?v=wovK_ysdbgc) <br>
