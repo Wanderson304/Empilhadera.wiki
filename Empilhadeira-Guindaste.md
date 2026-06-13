@@ -6,4 +6,6 @@ Associado a [Formação caminhão Munck](https://github.com/Wanderson304/Empilha
 [Curso de Operador de Guindaste Articulado](https://movcargatreinamentos.com.br/wp/guindaste-articulado-formacao/) <br>
 [Curso de Operador de Guindaste Telescópico](https://movcargatreinamentos.com.br/wp/curso-guindaste-telescopico-formacao/) <br>
 
+Siga para [Plano-de-Ring](https://github.com/Wanderson304/Empilhadera/wiki/Plano-de-Ring) <br>
+
 
