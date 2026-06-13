@@ -1,4 +1,4 @@
-**Empilhamento caminhão Munck**
+**Empilh. Operador Guindaste articulado (Munck)**
 
 Status: ❌ ⏳ ✔️
 
