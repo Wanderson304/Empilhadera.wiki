@@ -19,7 +19,7 @@ Associado a [Formação Guindaste Telescopio](https://github.com/Wanderson304/Em
 
 **Certificações**
 
-[NR18]() - ❌ <br>
+[NR18](https://inspiraengenharia.com.br/courses/nr-18-curso-com-certificado/) - ❌ <br>
 [Curso de Transporte de Cargas Indivisíveis]() - ❌ <br>
 
 [[Obs. Já pode procurar vaga do motorista de caminhão Munck]]
